@@ -4,6 +4,7 @@ import { Analytics } from "@vercel/analytics/next";
 import { LanguageProvider } from "@/lib/LanguageContext";
 import { FarcasterProvider } from "@/components/FarcasterProvider";
 import { WagmiProvider } from "@/components/WagmiProvider";
+import { Analytics } from '@vercel/analytics/next';
 import "./globals.css";
 
 const geistSans = Geist({
